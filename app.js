@@ -9,9 +9,9 @@ function checkWeather() {
     return;
   }
 
-  const weatherOptions = ["Sunny ☀️", "Cloudy ☁️", "Rainy 🌧️", "Windy 🌬️"];
+  const weatherOptions = ["winters ☀️", "Cloudy ☁️", "Rainy 🌧️", "Windy 🌬️"];
   const moods = {
-    "Sunny ☀️": "Perfect day to smile 😄",
+    "winters ☀️": "Perfect day to smile 😄",
     "Cloudy ☁️": "Feeling calm and lazy 😌",
     "Rainy 🌧️": "Mood: Netflix & chai ☕",
     "Windy 🌬️": "Fresh vibes only 🌿"
